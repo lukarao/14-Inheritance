@@ -16,7 +16,7 @@ class Truck : public Vehicle {
         Truck(string manufacturer, int yearBuilt, int towingCapacity);
         int getTowingCapacity() const;
         void setTowingCapacity(int newTowingCapacity);
-        void displayInfo() const;
+        void displayInfo() const override;
 };
 
 #endif

@@ -19,7 +19,7 @@ void Car::setNumDoors(int newNumDoors) {
     numDoors = newNumDoors;
 }
 
-void Car::displayInfo() const override {
+void Car::displayInfo() const {
     Vehicle::displayInfo();
     cout << "Number of Doors: " << getNumDoors() << endl;
 }

@@ -16,7 +16,7 @@ class Car : public Vehicle {
         Car(string manufacturer, int yearBuilt, int numDoors);
         int getNumDoors() const;
         void setNumDoors(int newNumDoors);
-        void displayInfo() const;
+        void displayInfo() const override;
 };
 
 #endif

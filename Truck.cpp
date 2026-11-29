@@ -19,7 +19,7 @@ void Truck::setTowingCapacity(int newTowingCapacity) {
     towingCapacity = newTowingCapacity;
 }
 
-void Truck::displayInfo() const override {
+void Truck::displayInfo() const {
     Vehicle::displayInfo();
     cout << "Towing Capacity: " << getTowingCapacity() << endl;
 }
