@@ -9,7 +9,7 @@
 
 using namespace std;
 
-Truck::Car(string manufacturer, int yearBuilt, int towingCapacity) : Vehicle(manufacturer, yearBuilt), towingCapacity(towingCapacity) {}
+Truck::Truck(string manufacturer, int yearBuilt, int towingCapacity) : Vehicle(manufacturer, yearBuilt), towingCapacity(towingCapacity) {}
 
 int Truck::getTowingCapacity() const {
     return towingCapacity;
@@ -21,5 +21,5 @@ void Truck::setTowingCapacity(int newTowingCapacity) {
 
 void Truck::displayInfo() const {
     Vehicle::displayInfo();
-    cout << "Towing Capacity: " << getNumDoors() << endl;
+    cout << "Towing Capacity: " << getTowingCapacity() << endl;
 }
