@@ -10,7 +10,7 @@
 
 class Car : public Vehicle {
     private:
-        int numDoors
+        int numDoors;
 
     public:
         Car(string, int, int);
