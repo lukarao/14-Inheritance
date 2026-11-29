@@ -13,9 +13,9 @@ class Truck : public Vehicle {
         int towingCapacity;
 
     public:
-        Truck(string, int, int);
+        Truck(string manufacturer, int yearBuilt, int towingCapacity);
         int getTowingCapacity() const;
-        void setTowingCapacity(int);
+        void setTowingCapacity(int newTowingCapacity);
         void displayInfo() const;
 };
 

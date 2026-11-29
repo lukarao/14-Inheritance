@@ -15,11 +15,11 @@ class Vehicle {
         int yearBuilt;
 
     public:
-        Vehicle(string, int);
+        Vehicle(string manufacturer, int yearBuilt);
         string getManufacturer() const;
-        void setManufacturer(string);
+        void setManufacturer(string newManufacturer);
         int getYearBuilt() const;
-        void setYearBuilt(int);
+        void setYearBuilt(int newYearBuilt);
         void displayInfo() const;
 };
 

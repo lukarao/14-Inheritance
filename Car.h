@@ -13,9 +13,9 @@ class Car : public Vehicle {
         int numDoors;
 
     public:
-        Car(string, int, int);
+        Car(string manufacturer, int yearBuilt, int numDoors);
         int getNumDoors() const;
-        void setNumDoors(int);
+        void setNumDoors(int newNumDoors);
         void displayInfo() const;
 };
 
