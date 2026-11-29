@@ -20,7 +20,7 @@ class Vehicle {
         void setManufacturer(string newManufacturer);
         int getYearBuilt() const;
         void setYearBuilt(int newYearBuilt);
-        void displayInfo() const;
+        virtual void displayInfo() const;
 };
 
 #endif
